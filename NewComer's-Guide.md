@@ -1,4 +1,4 @@
-### NewComer’s Guide
+# NewComer’s Guide
 
 이 OpenWRT NewComer’s 가이드는 현재 또는 새로운 라우터에 OpenWRT를 설치할 수 있는 간단한 지침서이다. 결과물은 ISP를 통해 무선 접근을 제공하는, 간단하고 안전하며 기능적인 라우터가 될 것이다.
 
