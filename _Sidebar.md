@@ -6,6 +6,10 @@ Documentation
 * [[Experienced User Guide]]
 * [[Developer Guide]]
 * [[FAQ]]
+* [[OpenWrt build system - About]]
+* [[OpenWrt build system - Installation]]
+* [[OpenWrt build system - Usage]]
+* [[OpenWrt build system - Patches]]
 
 Network Security
 * [[ARP Level]]
