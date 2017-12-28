@@ -25,6 +25,7 @@ Packet forwarding
   
   Unix :  /proc/sys/net/ipv4/ip_forwarding 을 수정하여 내용을 1로 변경하면 된다.
        	  또는 echo 1 > /proc/sys/net/ipv4/ip_forwarding  으로도 가능하다.
+  
   Windows : regedit 를 열어서
             \HKLM\SYSTEM\CurrentControlSet\Services\Tcpip\Parameters
             \IPEnableRouter 를 1로 변경해주면 된다.		
