@@ -16,6 +16,21 @@ Address Resolution Protocol로, IP주소를 물리적 주소인 MAC주소와 대
 
 이 기법을 사용한 공격의 경우 특별한 이상 증상이 쉽게 나타나지 않기 때문에 사용자는 특별한 도구를 사용하지 않는 이상 쉽게 자신이 공격당하고 있다는 사실을 확인하기 힘들다.
 
+방법
+- victim에게 지속적으로 응답 패킷을 보내 ARP Cache Table을 변경하여 수신자의 MAC 주소를 변경하여, attacker에게 전달하게 된다.			                            (victim이 요청 패킷을 보낼 때 ) 
+- 그러나 attacker가 data를 받으면 목적지 ip를 확인하는데 불일치면 버린다.  즉 걸릴수가 있어서 Packet forwarding 해줘야된다. 
+
+Packet forwarding 
+- kernel 로,  공격자의 pc가 하나의 router 로 동작하기 때문에 victim pc 에서 Traceroute 명령으로 확인해볼 경우에 발견 될 수 있다. 	
+  Unix :  /proc/sys/net/ipv4/ip_forwarding 을 수정하여 내용을 1로 변경하면 된다.
+       	  또는 echo 1 > /proc/sys/net/ipv4/ip_forwarding  으로도 가능하다.
+  Windows : regedit 를 열어서
+            \HKLM\SYSTEM\CurrentControlSet\Services\Tcpip\Parameters
+            \IPEnableRouter 를 1로 변경해주면 된다.		
+- Application으로, traceroute 로 발견이 불가능하다. 				
+  fragrouter -B1 이라는 명령으로 해결할 수 있다.
+
+
 ***
 
 ### man in the middle attack(중간자 공격)
