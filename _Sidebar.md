@@ -21,5 +21,5 @@ Network Security
 * [[Intrusion Prevention System]]
 
 Now Studying
-* [[Definition ( NetWork )]]
-* [[Definition ( Security )]]
+* [[in Network]]
+* [[in Network Security]]
