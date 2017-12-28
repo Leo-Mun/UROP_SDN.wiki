@@ -22,6 +22,7 @@ Address Resolution Protocol로, IP주소를 물리적 주소인 MAC주소와 대
 
 Packet forwarding 
 - kernel 로,  공격자의 pc가 하나의 router 로 동작하기 때문에 victim pc 에서 Traceroute 명령으로 확인해볼 경우에 발견 될 수 있다.
+  
   Unix :  /proc/sys/net/ipv4/ip_forwarding 을 수정하여 내용을 1로 변경하면 된다.
        	  또는 echo 1 > /proc/sys/net/ipv4/ip_forwarding  으로도 가능하다.
   Windows : regedit 를 열어서
