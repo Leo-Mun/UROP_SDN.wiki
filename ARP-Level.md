@@ -5,7 +5,7 @@ Address Resolution Protocol로, IP주소를 물리적 주소인 MAC주소와 대
 
 - 이 protocol은 정적이여서 data를 보내는 송신자의 MAC 주소가 맞는지 판별 할 방법이 없다.
 
-- 데이터 전송방식  // http://blog.daum.net/ossogood/8435529
+데이터 전송방식  // http://blog.daum.net/ossogood/8435529
 - 브로드캐스트 :  브로드캐스트는 모든 호스트, 라우터에게 전송
 - 유니캐스트 : 특정한 하나의 PC에 전송
 - 멀티캐스트 : 요청이있는 특정 Host들에게만 전송 (수신자의 의지를 반영한 방식) ex) 수강신청툴, tv프로그램
