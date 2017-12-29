@@ -65,6 +65,7 @@ Packet forwarding
 패킷을 받은 컴퓨터들은  공격 대상 IP로 응답 패킷을 보내는데 공격 대상자는 수 많은 패킷을 분석하여 시스템 과부하가 생긴다. 
 
 **공격 예**
+
 [root@ground root]# ./smurf 192.168.0.50 bcast 0 10 1000
 smurf.c v4.0 by TFreak 
 Flooding 192.168.0.50 (. = 25 outgoing packets)  
@@ -73,6 +74,7 @@ Flooding 192.168.0.50 (. = 25 outgoing packets)
 Dst IP인 bcast (192.168.0.255)로 “192.168.0.50”에서 ICMP Request를 보낸 것으로 위장된 1000 size의 패킷을 10ms 간격으로 보내라.
 
 **방어 방법**
+
 Watch Mode :  공격당하는 입장에서는 외부에서 들어오는 ICMP 를 차단하거나 네트워크 장비단에서 ICMP를 차단해도 된다.
 
 *  ICMP = 호스트 서버와 인터넷 게이트웨이 사이에서 메시지를 제어하고 오류를 알려 주는 프로토콜, 송신측의 상황과 목적지 노드의 상황을 진단하는 프로토콜이다.
