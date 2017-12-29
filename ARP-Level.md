@@ -66,7 +66,9 @@ Packet forwarding
 
 - 공격 예
 [root@ground root]# ./smurf 192.168.0.50 bcast 0 10 1000 
+
 smurf.c v4.0 by TFreak 
+
 Flooding 192.168.0.50 (. = 25 outgoing packets)  
 
 -> 위의 공격화면의 의미를 설명하면 다음과 같다. 
