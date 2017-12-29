@@ -61,6 +61,7 @@ Packet forwarding
 ### Smurf attack(스머프 공격, DOS(Denial of Service) 공격 중 하나)
 
 // http://index-of.co.uk/Networking/2%5Bsuperdk%5D.pdf
+
 공격 대상의 IP로 출발지를 바꿔서 Broadcast 방식으로 ICMP( PING, 네트워크 연결확인 ), SYN 등을 통해 네트워크상의 모든 컴퓨터에게 에코 요청 패킷을 보낸다. 
 패킷을 받은 컴퓨터들은  공격 대상 IP로 응답 패킷을 보내는데 공격 대상자는 수 많은 패킷을 분석하여 시스템 과부하가 생긴다. 
 
