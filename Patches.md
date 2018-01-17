@@ -147,4 +147,9 @@ tool tree를 준비하려면 다음을 사용하십시오.
 패치를 새로 고치려면 다음을 수행하십시오
 <pre>make toolchain/gcc/update V=99</pre>
 
+## 패치 새로 고침
+패치된 패키지 (또는 커널)가 최신 버전으로 업데이트 되면 기존 패치가 더 이상 적용되지 않을 수 있으며 패치를 적용 할 때 패치가 제대로 표시되지 않을 수 있습니다. 전체 패치 시리즈를 rebase하기 위해서는 _refresh_ make target을 사용할 수 있습니다 :
+<pre>make package/example/refresh V=s</pre>
 
+커널의 경우 다음을 사용하십시오.
+<pre>make target/linux/refresh V=s</pre>
