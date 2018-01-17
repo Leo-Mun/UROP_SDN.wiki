@@ -5,7 +5,6 @@ Documentation
 * [[NewComer's Guide]]
 * [[Experienced User Guide]]
 * [[Developer Guide]]
-* [[FAQ]]
 * [[OpenWrt build system - About]]
 * [[OpenWrt build system - Installation]]
 * [[OpenWrt build system - Usage]]
