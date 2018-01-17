@@ -91,9 +91,6 @@ quilt edit 명령을 사용하여 패치 된 파일을 편집하고 변경이 �
 <pre>quilt files</pre>
 
 quilt diff로 변경 사항을 검토하십시오.
-<pre>quilt files</pre>
-
-quilt diff로 변경 사항을 검토하십시오.
 <pre>quilt diff</pre>
 
 diff가 괜찮은 것처럼 보이면 퀼트 새로 고침을 진행하여 변경된 내용으로 현재 패치를 업데이트하십시오.
@@ -103,11 +100,51 @@ buildroot의 최상위 디렉토리로 다시 변경하십시오.
 <pre>cd ../../../</pre>
 
 업데이트 된 패치 파일을 buildroot로 이동하려면 패키지에서 update를 실행하십시오.
-<pre>make package / example / update V = s</pre>
+<pre>make package/example/update V = s</pre>
 
 마지막으로 패키지를 다시 빌드하여 변경 사항을 테스트하십시오.
 <pre>package/example/{clean,compile} package/index V=s</pre>
 
+## 커널 패치 추가 또는 편집
 
+커널 패치 수정 프로세스는 패키지의 경우와 동일하며 make 대상과 디렉토리 만 다릅니다.
+<br>커널의 경우 패치 용 하위 디렉토리가 추가로 사용되며 일반 / 모든 아키텍처에 공통적 인 패치가 포함되어 있으며 플랫폼 / 현재 대상에 관련된 패치가 포함되어 있습니다.
+
+커널 트리를 준비하려면 다음을 사용하십시오.
+<pre>make target/linux/{clean,prepare} V=s QUILT=1</pre>
+
+자세 조정을 위해 소스 트리는 linux-architecture 하위 디렉토리에 있습니다.
+<pre>cd build_dir/linux-*/linux-3.*</pre>
+
+Barrier Breaker (트렁크)의 경우, 소스 트리는 target-architecture 서브 디렉토리에 있습니다 (잠재적으로 서브 테이블이 있음).
+<pre>cd build_dir/target-*/linux-*/linux-3.*</pre>
+
+변경 사항을 빌드 트리에서 buildroot 트리로 다시 이동하면 다음 작업이 수행됩니다 (이 작업을 수행하려면 트렁크로 돌아 가야합니다).
+<pre>make target/linux/update package/index V=s <br>
+(:! : 올바른 접두사인 platform/000-abc.patch 또는 generic/000-abc.patch로 패치 이름을 지정해야합니다. 그렇지 않으면 업데이트가 올바르게 작동하지 않을 수 있습니다.)</pre>
+
+그 후, 우리의 패치가 적용되었는지 아닌지를 확인하고자한다면, 우리는 최상위 디렉토리로 갈 수 있습니다.
+<pre>cd ../../../../</pre>
+
+그리고 수정을위한 리눅스 폴더를 다시 준비하기
+<pre>make target/linux/{clean,prepare} V=s QUILT=1</pre>
+
+이 과정에서 적용된 모든 패치가 표시 될 것입니다. 우리가 패치를 배치한 디렉토리에 따라 generic / or platform /으로 시작됩니다. 적용된 패치를 검색하는 또 다른 방법은
+<pre>quilt series</pre>
+
+이전 섹션에서 설명한대로  _make target/linux/{clean,prepare}_을 만든 후에
+
+
+## 툴체인(Tool Chain) 패치 추가 또는 편집
+예 : gcc :
+
+tool tree를 준비하려면 다음을 사용하십시오.
+<pre>make toolchain/gcc/{clean,prepare} V=99 QUILT=1</pre>
+
+소스 트리는 선택한 lib 및 gcc에 따라 다릅니다.
+<pre>cd build_dir/toolchain-mips_r2_gcc-4.3.3+cs_uClibc-0.9.30.1/gcc-4.3.3</pre>
+
+패치를 새로 고치려면 다음을 수행하십시오
+<pre>make toolchain/gcc/update V=99</pre>
 
 
