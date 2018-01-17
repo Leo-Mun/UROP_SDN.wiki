@@ -8,7 +8,7 @@ Documentation
 * [[OpenWrt build system - About]]
 * [[OpenWrt build system - Installation]]
 * [[OpenWrt build system - Usage]]
-* [[OpenWrt build system - Patches]]
+* [[Patches]]
 
 Network Security
 * [[ARP Level]]
