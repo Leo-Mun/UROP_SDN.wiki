@@ -10,7 +10,7 @@
 
 ## Procedure
 <pre>1. 루트가 아닌 사용자에서 실행하세요
-2. <buildroot dir> 디렉토리에있는 모든 명령을 실행하십시오. ~ / openwrt / trunk / </pre>
+2. buildroot dir 디렉토리에있는 모든 명령을 실행하십시오. ~/openwrt/trunk/</pre>
 
 1. OpenWrt 소스를 업데이트하십시오.
 2. 패키지 피드를 업데이트하고 설치하십시오.
