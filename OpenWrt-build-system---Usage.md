@@ -9,7 +9,7 @@
 * ~/.bashrc의 PATH 변수 앞에 / staging_dir / host / bin 및 <buildroot dir> / staging_dir / toolchain- <platform> - <gcc_ver> - <libc_ver> / bin을 추가하십시오. 스테이징 디렉토리는 빌드 시작 직후에 생성되며 툴체인 빌드가 시작되면 툴체인 디렉토리가 생성됩니다. 빌드는 여러 셸을 생성합니다. 이 중 일부는 도구 체인 바이너리가 PATH에 존재할 것으로 예상합니다.
 
 ## Procedure
-<pre> 1. 루트가 아닌 사용자에서 실행하세요
+<pre>1. 루트가 아닌 사용자에서 실행하세요
 2. <buildroot dir> 디렉토리에있는 모든 명령을 실행하십시오. ~ / openwrt / trunk / </pre>
 
 1. OpenWrt 소스를 업데이트하십시오.
