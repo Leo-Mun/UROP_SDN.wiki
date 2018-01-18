@@ -41,7 +41,8 @@ M-SEARCH * HTTP/1.1
 NOTIFY * HTTP/1.1
 HTTP/1.1 200 OK
 
-HTTP
+#HTTP
+- https://www.joinc.co.kr/w/Site/Network_Programing/AdvancedComm/HTTP
 
 #IGMPv2
 - IGMP는 호스트들을 멀티캐스트 그룹에 등록시키는 프로토콜임.
