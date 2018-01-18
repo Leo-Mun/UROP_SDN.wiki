@@ -1,4 +1,4 @@
-### ARP
+# ARP
 Address Resolution Protocol로, IP주소를 물리적 주소인 MAC주소와 대응시키기 위한 프로토콜이다. // http://egloos.zum.com/Esunny/v/4052993
 
 - 동작 원리는  수신자의 ip만 알고 있는 경우, MAC주소를 알아내기 위해서는 ARP 테이블을 확인하고 없으면 ARP 요청 메시지(송신자 물리주소, 송신자 IP주소, 00-00-00-00-00, 수신자 IP주소) 를 브로드캐스트를 한다. 그에 해당하는 ARP 응답메시지를 유니캐스트로 ARP 요청 메시지를 보낸 송신자에게 전송.(송신지 호스트는 ARP Cache Table을 설정하여 이를 이용하여 전송)
