@@ -7,7 +7,7 @@
 ### [[OpenWrt build system - Installation]] <pre>OpenWrt 빌드 시스템 설정</pre>
 ### [[OpenWrt build system - Usage]] <pre>빌드 시스템을 사용하여 OpenWrt 컴파일</pre>
 ### [Build VM](https://wiki.openwrt.org/doc/howto/buildvm) <pre> 빌드 시스템을 사용하여 가상 시스템 내에서 OpenWrt 컴파일 </pre>
-### [Feeds](https://wiki.openwrt.org/doc/devel/feeds) <pre> 패키지 피드 작업 </pre>
+### [[Feeds]] <pre> 패키지 피드 작업 </pre>
 ### [Image Generator](https://wiki.openwrt.org/doc/howto/obtain.firmware.generate) <pre> 이미지 생성기 (일명 이미지 빌더)를 사용하면 빌드 시스템을 컴파일하거나 설정하지 않고도 사용자 정의 이미지를 만들 수 있습니다. </pre>
 ### [SDK](https://wiki.openwrt.org/doc/howto/obtain.firmware.sdk) <pre> SDK를 사용하여 패키지 소스 컴파일 </pre>
 
