@@ -128,7 +128,39 @@ inet_addr()과 차이는 in_addr 구조체 변수를 사용한다는 점이다.<
 4. Application 계층
    - 프로그램의 성격에 따라 server, client로 구별, 이 때 규약(Protocol)이 생성.
    - 대부분의 네트워크 프로그래밍이 속한다.
-
+* 각 계층을 담당하는 것이 SW 일수도 있고(SDN), NIC와 같은 물리적 장치일 수 있다.(전통적인 네트워크 구성방식)
 ### TCP 서버 구성에 필요한 함수들
-1. bind()
-   * 
+**1. socket()**
+   * 소켓 생성시 사용 되는 함수<br>
+
+         int socket(int domain, int type, int protocol);
+
+domain   : 소켓이 사용할 프로토콜 체계 정보.<br>
+type     : 소켓의 데이터 전송방식에 대한 정보.<br>
+protocol : 디바이스간 통신에 사용 되는 프로토콜 정보.<br>
+
+**2. bind()**
+   * 초기화된 주소정보를 소켓에게 할당하는 함수.<br>
+
+          int bind(int sockfd, struct sockaddr *myaddr, socklen_t addrlen);
+
+sockfd  : 주소정보를 할당할 소켓의 파일 디스크립터<br>
+myaddr  : 할당하고자 하는 주소정보를 지닌 구조체 변수<br>
+addrlen : 2번째 인자의 길이정보<br>
+
+**3. listen()**
+   * 클라이언트가 연결요청을 할 수 있는 '연결요청 대기상태'가 되는 함수.
+
+          int listen(int sock, int backlog);
+
+sock    : 연결 대기상태에 두고자 하는 소켓의 파일 디스크립터. <br>
+backlog : 연결요청 대기 큐의 크기정보.<br>
+
+**4. accept()**
+   * 대기 큐에서 대기중인 클라이언트의 요청을 수락하는 기능의 함수.
+
+         int accept(int sock, struct sockaddr *addr, socklen_t *addrlen);
+
+sock    : 서버 소켓의 파일 디스크립터.<br>
+addr    : 연결요청한 클라이언트의 주소정보를 담을 변수, 완료 시 클라이언트 소켓의 주소정보가 채워진다.<br>
+addrlen : 두 번째 매개변수의 주소의 변수 크기를 바이트 단위로 전달.<br>
