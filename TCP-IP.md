@@ -81,7 +81,7 @@ IPv4의 주소체계를 표현하기 위해 'sockaddr_in'구조체를 사용
              sa_family_t sin_family;  // 주소체계
              char        sa_data[14]; // 이곳에 IP주소, Port 번호가 포함되어있다.
          }
-그리고 남는 나머지 부분을 0으로 채워서 sockaddr_in과 sockaddr의 크기를 동일하게 맞춰준다.
+각 멤버에 맞는 데이터를 입력 후, 남는 부분을 0으로 채워서 sockaddr_in과 sockaddr의 크기를 동일하게 맞춰준다.
 
 ### TCP/IP 스택구조
 
