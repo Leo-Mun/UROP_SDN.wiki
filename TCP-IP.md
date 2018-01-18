@@ -50,6 +50,39 @@
    * 하나의 운영체제 내에서 동일한 포트번호를 할당할 순 없지만 TCP, UDP소켓에는 동일한 포트번호를 할당할 수 있다.
 * 데이터 전송의 목적지 주소에는 IP주소와 포트번호가 있어야 됨 
 
+#### 주소의 표현
+IPv4의 주소체계를 표현하기 위해 'sockaddr_in'구조체를 사용
+#### sockaddr_in 구성
+         struct sockaddr_in
+         {
+            sa_family_t    sin_family;
+            unit16_t       sin_port;
+            struct in_addr sin_addr;
+            char           siz_zero[8];
+         }   
+         struct in_addr
+         {   
+            in_addr_t s_addr; // IPv4 address (32-bit)
+         }
+1. sin_family                     
+   - 주소체계를 의미
+   - 종류로는 AF_INET(IPv4 프로토콜), AF_INET6(IPv6 프로토콜), AF_LOCAL(Local통신 유닉스 프로토콜) 이 존재
+2. sin_port
+   - 16비트 Port번호를 네트워크 바이트 순서로 저장
+3. sin_addr
+   - 32비트의 IP주소를 네트워크 바이트 순서로 저장
+4. sin_zero
+   - sockaddr_in과 sockaddr의 크기를 일치시키기 위해 삽입된 멤버.
+   - 특별한 의미는 없지만 공간을 채울땐 반드시 0으로 채워야 함.<br>
+
+#### sockaddr 구조체
+         struct sockaddr
+         {
+             sa_family_t sin_family;  // 주소체계
+             char        sa_data[14]; // 이곳에 IP주소, Port 번호가 포함되어있다.
+         }
+그리고 남는 나머지 부분을 0으로 채워서 sockaddr_in과 sockaddr의 크기를 동일하게 맞춰준다.
+
 ### TCP/IP 스택구조
 
 - 데이터 송수신 과정을 4단계로 계층화.
@@ -71,3 +104,7 @@
 4. Application 계층
    - 프로그램의 성격에 따라 server, client로 구별, 이 때 규약(Protocol)이 생성.
    - 대부분의 네트워크 프로그래밍이 속한다.
+
+### TCP 서버 구성에 필요한 함수들
+1. bind()
+   *
