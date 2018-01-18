@@ -83,6 +83,30 @@ IPv4의 주소체계를 표현하기 위해 'sockaddr_in'구조체를 사용
          }
 각 멤버에 맞는 데이터를 입력 후, 남는 부분을 0으로 채워서 sockaddr_in과 sockaddr의 크기를 동일하게 맞춰준다.
 
+### 인터넷 주소의 초기화, 할당
+- 흔히 알고 있는 "xxx.xxx.xxx.xxx"는 십진수 표현방식(Dotted-Decimal Notation). 하지만 컴퓨터는 이것을 하나의 정수로 나타내줘야한다.
+1. inet_addr()
+
+         in_addr_t inet_addr(const char *string);
+
+반환값으로는 변환에 성공시 네트워크 바이트 순서(빅 엔디안)으로 변환된 32비트의 정수값, 실패 시 INADDR_NONE 가 반환 됨
+
+2. inet_aton()
+
+        int inet_aton(const char *string, struct in_addr *addr); 
+
+string : 변환할 IP주소 정보를 담고있는 문자열<br>
+aadr   : 변환된 정보를 저장할 in_addr 구조체 변수<br>
+반환값으로는 성공시 1, 실패 시 0 을 반환한다.<br>
+inet_addr()과 차이는 in_addr 구조체 변수를 사용한다는 점이다.<br>
+
+3. inet_ntoa()
+
+       char *inet_ntoa(struct in_addr adr);
+
+인자로 전달된 정수형태의 IP주소값을 문자열 형태의 IP주소 정보로 변환하여 반환하는 함수.
+반환값으로는 성공시 변환된 문자열의 주소값, 실패 시 -1 가 반환.
+
 ### TCP/IP 스택구조
 
 - 데이터 송수신 과정을 4단계로 계층화.
@@ -107,4 +131,4 @@ IPv4의 주소체계를 표현하기 위해 'sockaddr_in'구조체를 사용
 
 ### TCP 서버 구성에 필요한 함수들
 1. bind()
-   *
+   * 
