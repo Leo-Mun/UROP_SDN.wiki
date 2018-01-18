@@ -33,7 +33,7 @@ OpenWrt의 사용자 정의 빌드를 작성하거나 개발에 기여하려면 
 ### [Software Libraries](https://wiki.openwrt.org/doc/devel/links.software.libraries)	<pre> 당신이 사용할 수 있는 라이브러리들</pre>
 ### [Crosscompile](https://wiki.openwrt.org/doc/devel/crosscompile)	<pre>소스를 패키징하지 않고 바이너리로 크로스 컴파일</pre>
 ### [Packages](https://wiki.openwrt.org/doc/devel/packages)	<pre> 패키징 소프트웨어 </pre>
-### [Feeds](https://wiki.openwrt.org/doc/devel/feeds)	<pre> 패키지 피드 작업 </pre>
+### [[Feeds]]	<pre> 패키지 피드 작업 </pre>
 ### [Dependencies](https://wiki.openwrt.org/doc/devel/dependencies)	<pre> 패키지에 의존성(dependencies) 사용하기 </pre>
 ### [Patches](https://wiki.openwrt.org/doc/devel/patches)	<pre> 패치 추가, 수정 및 새로 고침 </pre>
 ### [Bugs](https://wiki.openwrt.org/doc/devel/bugs)	<pre> 버그보고 및 추적 </pre>
