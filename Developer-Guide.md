@@ -35,7 +35,7 @@ OpenWrt의 사용자 정의 빌드를 작성하거나 개발에 기여하려면 
 ### [Packages](https://wiki.openwrt.org/doc/devel/packages)	<pre> 패키징 소프트웨어 </pre>
 ### [[Feeds]]	<pre> 패키지 피드 작업 </pre>
 ### [Dependencies](https://wiki.openwrt.org/doc/devel/dependencies)	<pre> 패키지에 의존성(dependencies) 사용하기 </pre>
-### [Patches](https://wiki.openwrt.org/doc/devel/patches)	<pre> 패치 추가, 수정 및 새로 고침 </pre>
+### [[Patches]]	<pre> 패치 추가, 수정 및 새로 고침 </pre>
 ### [Bugs](https://wiki.openwrt.org/doc/devel/bugs)	<pre> 버그보고 및 추적 </pre>
 ### [UCI-Lua](https://wiki.openwrt.org/doc/devel/uci-lua)	<pre> UCI를위한 루아 바인딩 </pre>
 ### [LuCI](https://wiki.openwrt.org/doc/devel/luci)	<pre> LuCI 애드온 개발 </pre>
