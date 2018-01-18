@@ -9,6 +9,7 @@ Documentation
 * [[OpenWrt build system - Installation]]
 * [[OpenWrt build system - Usage]]
 * [[Patches]]
+* [[Feeds]]
 
 Latest Technology of network
 * [[ARP Level]]
