@@ -1,6 +1,6 @@
 OpenWrt의 사용자 정의 빌드를 작성하거나 개발에 기여하려면 여기에서 시작하십시오. 개발에 도움이 되는 많은 툴이 있습니다.
 
-## Developer Guide
+# Developer Guide
 이 기사에서는 소프트웨어의 사용자 정의 빌드를 작성하기 위해 OpenWrt 소스를 컴파일하는 데 중점을 둡니다. <br>
 
 ### [[OpenWrt build system - About]] <pre>Openwrt 빌드에 대해서</pre>
@@ -14,7 +14,7 @@ OpenWrt의 사용자 정의 빌드를 작성하거나 개발에 기여하려면 
 
 ***
 
-## Deveploping
+# Deveploping
 특정 개발 관련 작업의 문서
 
 <br>
@@ -46,14 +46,14 @@ OpenWrt의 사용자 정의 빌드를 작성하거나 개발에 기여하려면 
 
 ***
 
-## Patching
+# Patching
 특정 패치 관련 작업에 대한 설명서입니다. 즉, 패치를 작성하여 OpenWrt-dev 메일링 리스트에 제대로 제출하는 방법입니다. <br><br>
 
 ### [Using GIT](https://wiki.openwrt.org/doc/patch/using.git) <pre> Primer </pre>
 
 ***
 
-## Technical references
+# Technical references
 다양한 OpenWrt 구성 요소의 배경 정보 및 기술 설명을 다루는 기사
 
 [https://wiki.openwrt.org/doc/guide-developer](https://wiki.openwrt.org/doc/guide-developer)
