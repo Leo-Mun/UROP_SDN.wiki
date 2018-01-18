@@ -10,7 +10,7 @@ Address Resolution Protocol로, IP주소를 물리적 주소인 MAC주소와 대
 - 유니캐스트 : 특정한 하나의 PC에 전송
 - 멀티캐스트 : 요청이 있는 특정 Host들에게만 전송 (수신자의 의지를 반영한 방식) ex) 수강신청툴, tv프로그램
 *** 
-### ARP Spoofing
+# ARP Spoofing
     
 근거리 통신망(LAN) 하에서 주소 결정 프로토콜(ARP) 메시지를 이용하여 상대방의 데이터 패킷을 중간에서 가로채는 중간자 공격 기법이다. 이 공격은 데이터 링크 상의 프로토콜인 ARP 프로토콜을 이용하기 때문에 근거리상의 통신에서만 사용할 수 있는 공격이다.
 
@@ -35,7 +35,7 @@ Packet forwarding
 
 ***
 
-### man in the middle attack(중간자 공격)
+# man in the middle attack(중간자 공격)
 
 네트워크 통신을 조작하여 통신 내용을 도청하거나 조작하는 공격 기법이다. 중간자 공격은 통신을 연결하는 두 사람 사이에 중간자가 침입하여(프록시처럼), 두 사람은 상대방에게 연결했다고 생각하지만 실제로는 두 사람은 중간자에게 연결되어 있으며 중간자가 한쪽에서 전달된 정보를 도청 및 조작한 후 다른 쪽으로 전달한다.
 
@@ -58,7 +58,7 @@ Packet forwarding
 
 ***
 
-### Smurf attack(스머프 공격, DOS(Denial of Service) 공격 중 하나)
+# Smurf attack(스머프 공격, DOS(Denial of Service) 공격 중 하나)
 // http://index-of.co.uk/Networking/2%5Bsuperdk%5D.pdf
 
 공격 대상의 IP로 출발지를 바꿔서 Broadcast 방식으로 ICMP( PING, 네트워크 연결확인 ), SYN 등을 통해 네트워크상의 모든 컴퓨터에게 에코 요청 패킷을 보낸다. 
@@ -83,7 +83,7 @@ Watch Mode :  공격당하는 입장에서는 외부에서 들어오는 ICMP 를
 
 ***
 
-### Packet sniffing
+# Packet sniffing
 네트워크 통신 내용을 도청하는 행위* 
 - Sniffing은 네트워크 상에서 자신이 아닌 다른 상대방들의 패킷 교환을 엿듣는 것을 의미, 간단히 말하여 네트워크 트래픽을 도청(eavesdropping)하는 과정을 스니핑이라고 할 수 있다. 이런 스니핑을 할 수 있도록 하는 도구를 스니퍼(Sniffer)라고 한다.
 - 스니핑은 보안의 기본 요소 중 기밀성을 해치는 공격 방법이다.
@@ -117,10 +117,10 @@ Watch Mode :  공격당하는 입장에서는 외부에서 들어오는 ICMP 를
 - 'Antisniff'라는 도구를 통해 네트워크 인터페이스가 promiscuius 모드인지 판별하여 차단.
 ***
 
-### Mac flooding
+# Mac flooding
 공격자가 피해자의 MAC Table을 가득 채워서 모든 패킷을 플러딩 하도록 만드는 기법, 스위치가 모든 패킷을 플러딩하게 되면 스위치가 허브와 같은 방식으로 동작하게 되고 공격자는 자연스럽게 중간에서 패킷을 가로채서 확인할 수 있는 스니핑이 가능하게 되고, 스위치는 과부하가 걸려 정상적인 통신이 되지 않게 하는 공격
 
-### 대응책
+## 대응책
 #### Port Security
    - 특정 포트에 학습할 수 있는 MAC의 갯수를 제한하여 허가된  MAC에만 접속 할 수 있게 하는 것.
    - 설정조건
