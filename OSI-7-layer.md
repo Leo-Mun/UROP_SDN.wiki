@@ -42,4 +42,9 @@ NOTIFY * HTTP/1.1
 HTTP/1.1 200 OK
 
 HTTP
-IGMPv2
+
+#IGMPv2
+- IGMP는 호스트들을 멀티캐스트 그룹에 등록시키는 프로토콜임.
+호스트들은 멀티캐스트 라우터에 IGMP 메시지를 보내 그룹멤버십을 알아내고, 라우터들은 periodic queries를 보내 active 그룹과 inactive그룹을 구분.
+
+IGMP에는 총 세가지 버전이 있음: IGMPv1, IGMPv2, IGMPv3
