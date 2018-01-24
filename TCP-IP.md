@@ -292,3 +292,7 @@ addrlen : 2번째 인자의 주소의 바이트단위 길이정보.
 서버와 클라이언트의 통신 과정은 아래의 그림과 같이 표현할 수 있다.<br>
 ![](https://github.com/Leo-Mun/UROP_SDN/blob/master/Wiki's%20resource/tcp:ip_flow.png)
 
+   * send(), recv()와 read(), write()의 차이
+      * send(), recv()는 통신에 좀 더 특화된 함수로써 socket lib에 선언되어 있다.
+      * read(), write()는 다양한 곳에서 사용 되는 범용적인 함수로써 사용 시 OS가 직접 처리를 해줄 수 도 있다.
+      * 큰 차이점중 하나는 flag를 사용할 필요가 없다면 send(), recv() 사용을 해야 한다면 read(), write()를 사용하면 된다.
