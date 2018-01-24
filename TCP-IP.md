@@ -288,3 +288,7 @@ addrlen : 2번째 인자의 주소의 바이트단위 길이정보.
 		fputc('\n', stderr);
 		exit(1);
 	}
+
+서버와 클라이언트의 통신 과정은 아래의 그림과 같이 표현할 수 있다.<br>
+![](https://github.com/Leo-Mun/UROP_SDN/blob/master/Wiki's%20resource/tcp:ip_flow.png)
+
