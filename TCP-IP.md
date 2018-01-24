@@ -165,3 +165,126 @@ sock : 서버 소켓의 파일 디스크립터.<br>
 addr : 연결요청한 클라이언트의 주소정보를 담을 변수, 완료 시 클라이언트 소켓의 주소정보가 채워진다.<br>
 addrlen : 두 번째 매개변수의 주소의 변수 크기를 바이트 단위로 전달.<br>
 
+**5. connect()**
+   * 클라이언트에서만 사용 되는 함수로써, 서버에 연결요청을 목적으로 하는 함수.
+
+      int connect(int sock, sockaddr *servaddr, socklen_t addrlen)
+
+sock : 클라이언트 소켓 파일 디스크립터.
+servaddr : 연결요청할 서버의 주소정보를 담은 변수.
+addrlen : 2번째 인자의 주소의 바이트단위 길이정보.
+
+**간단한 "Hello World" 서버 소스코드**
+        
+    #include <stdio.h>
+	#include <stdlib.h>
+	#include <string.h>
+	#include <unistd.h>
+	#include <arpa/inet.h>
+	#include <sys/socket.h>
+
+	void error_handling(char *message);
+
+	int main( int argc, char *argv[])
+	{
+		int serv_sock;
+		int clnt_sock;
+
+		struct sockaddr_in serv_addr;
+		struct sockaddr_in clnt_addr;
+		socklen_t clnt_addr_size;
+		
+		char message[] = "Hello Stranger!";
+
+		if( argc != 2)
+		{
+			printf("Usage : %s <port>\n",argv[0]);
+			exit(1);
+		}
+
+		serv_sock = socket(PF_INET, SOCK_STREAM, 0); // socket create
+		if( serv_sock == -1 )
+			error_handling("socket() error");
+
+		memset(&serv_addr, 0, sizeof(serv_addr));
+		serv_addr.sin_family = AF_INET;
+		serv_addr.sin_addr.s_addr = htonl(INADDR_ANY);
+		serv_addr.sin_port = htons(atoi(argv[1]));
+
+		if( bind(serv_sock, (struct sockaddr*) &serv_addr, sizeof(serv_addr)) == 1) // bind func call
+			error_handling("bind() error");
+
+		if( listen(serv_sock, 20) == -1) // listen func call
+			error_handling("listen() error");
+
+		clnt_addr_size = sizeof(clnt_addr);
+		clnt_sock = accept( serv_sock, (struct sockaddr*)&clnt_addr, &clnt_addr_size); // accept func call 
+		if( clnt_sock == -1 )
+			error_handling("accept() error");
+
+		write(clnt_sock, message, sizeof(message)); // data trade, if white func call => linking sign exist
+		close(clnt_sock);
+		close(serv_sock);
+
+		return 0;
+	}
+
+	void error_handling(char *message)
+	{
+		fputs(message, stderr);
+		fputc('\n', stderr);
+		exit(1);
+	}
+
+**클라이언트 소스코드**
+
+    #include <stdio.h>
+	#include <stdlib.h>
+	#include <string.h>
+	#include <unistd.h>
+	#include <arpa/inet.h>
+	#include <sys/socket.h>
+
+	void error_handling(char *message);
+
+	int main(int argc, char *argv[])
+	{
+		int sock;
+		struct sockaddr_in serv_addr;
+		char message[30];
+		int str_len = 0;
+		int idx = 0, read_len = 0;
+
+		if( argc != 3 )
+		{
+			printf("Usage : %s <IP> <port>\n", argv[0]);
+			exit(1);
+		}
+
+		if( (sock = socket(PF_INET, SOCK_STREAM, 0)) == -1 )
+			error_handling("Socket() error!");
+		
+
+		memset(&serv_addr, 0, sizeof(serv_addr));
+		serv_addr.sin_family = AF_INET;
+		serv_addr.sin_addr.s_addr = inet_addr(argv[1]);
+		serv_addr.sin_port = htons(atoi(argv[2]));
+
+		if( connect(sock, (struct sockaddr*)&serv_addr, sizeof(serv_addr)) == -1 )
+			error_handling("connect() error");
+
+		if( recv(sock, message, sizeof(message), 0) == -1 )
+			error_handling("recv() error!");
+
+		printf("Message from server : %s \n",message );
+
+		close(sock);
+		return 0;
+	}
+
+	void error_handling(char *message)
+	{
+		fputs(message, stderr);
+		fputc('\n', stderr);
+		exit(1);
+	}
