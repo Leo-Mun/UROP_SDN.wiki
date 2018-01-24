@@ -15,7 +15,3 @@ SYN 비트는 송신측과 수신측의 일련번호를 확인할때 사용된�
 
 Finish 비트 (FIN)
 Finish 비트는 프로세스가 완료됐고 데이터 스트림이 전송됐다는것을 의미한다.
-
-
-
-출처: http://stih.tistory.com/52 [STIH]
