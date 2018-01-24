@@ -161,6 +161,7 @@ backlog : 연결요청 대기 큐의 크기정보.<br>
 
          int accept(int sock, struct sockaddr *addr, socklen_t *addrlen);
 
-sock    : 서버 소켓의 파일 디스크립터.<br>
-addr    : 연결요청한 클라이언트의 주소정보를 담을 변수, 완료 시 클라이언트 소켓의 주소정보가 채워진다.<br>
+sock : 서버 소켓의 파일 디스크립터.<br>
+addr : 연결요청한 클라이언트의 주소정보를 담을 변수, 완료 시 클라이언트 소켓의 주소정보가 채워진다.<br>
 addrlen : 두 번째 매개변수의 주소의 변수 크기를 바이트 단위로 전달.<br>
+
