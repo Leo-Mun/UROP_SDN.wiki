@@ -5,7 +5,7 @@
    - 방화벽은 3계층에서 작용하지만 2계층에서도 작용이 가능하다
 
 # Firewall Rules
-<r>
+<ffffr>
 dddddd
 dddddd
 
