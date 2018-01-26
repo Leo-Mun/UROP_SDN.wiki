@@ -1,15 +1,35 @@
 # Firewall
+
    - 권한이 부여 된 통신을 허용하면서 무단 액세스를 차단하도록 설계된 컴퓨터 시스템 또는 네트워크의 일부
    - 규칙과 정책에 기반하여 네트워크 전송을 허용하거나 거부하도록 구성된다. 
    - 방화벽은 규칙이 올바르게 구성된 경우에만 안전하다.
    - 방화벽은 3계층에서 작용하지만 2계층에서도 작용이 가능하다
 
 # Firewall Rules
-<ffffr>
-dddddd
-dddddd
+   
+   - (s_ip, s_port, d_ip, d_port, protocol, action, interface) 로 인풋이 들어온다.
+   - 이 들어온 인풋값에서 필터링을 하여 방화벽이 작동된다.
+   
 
- 
-Stateless 는 http와 같이 이전의 상태를 기록하지 않는 접속이다 반면 Stateful은 상태를 기억하고 있는것이다.
+# Stateless Firewall v.s Stateful Firewall
+   
+   - Packet Filtering or Packet Classification 방화벽에서 사용된다.
+   - Stateless 는 http와 같이 이전의 상태를 기록하지 않는 접속이다 반면 Stateful은 상태를 기억하고 있는것이다.
+   - 일반적인 라우터 기반의 방화벽은 TCP패킷의 syn or syn-ack 로서 처리를 한다.
+   - 외부에서 내부로 들어오는 패킷을 차단하려면 라우터의 프로세서가 패킷의 TCP 헤더를 열어서 확인해야 하므로 부하가  발생
+   - 따라서 방화벽에서는 Stateful 패킷 필터링을 사용한다. 
+   - 이것은 외부접속에 대한 정보를 기록하고 외부에서 내부로의 응답이 오면 기록된 정보와 비교해서 정보가 존재하면 통과 시킨다.
+   - 따라서 Stateful 기능이 없다면 고속처리가 어려워진다.
+   - 하지만 Stateful은 모든 포트를 허락한다는 문제점이 존재한다.
 
+# Stateful Inspection
 
+   - Stateful Inspection은 1세대의 Packet filtering 방식과 2세대의 Application Gateway 방식의 장점을 혼합한 3세대 방화벽 기술
+   - 패킷이 첫 번째 규칙과 일치하면 방화벽은 FTP 메시지를 해석하고 일시적으로 데이터 세션에 대한 규칙을 추가한다.
+
+# DMZ
+   
+   - 조직의 내부 네트워크와 외부네트워크 사이에 위치 한 서브넷이다.
+   - 내부 네트워크와 외부 네트워크가 DMZ로 연결할 수 있도록 허용하면서도, DMZ 내의 컴퓨터는 오직 외부 네트워크에만 연결가능하다.
+   - 따라서 내부 네트워크로 불법적 연결을 시도하는 외부 네트워크가 있다면, DMZ가 막다른 골목이 된다. 
+   - 전자 메일, DNS, 웹용 서버는 데이터 베이스와 같은 중요한 서버와 분리되도록 DMZ에 있어야한다
