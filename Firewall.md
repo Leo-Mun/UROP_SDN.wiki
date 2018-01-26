@@ -5,9 +5,9 @@
    - 방화벽은 3계층에서 작용하지만 2계층에서도 작용이 가능하다
 
 # Firewall Rules
-   - Rule-set
-@ddddd
-     dddd 
+<r>
+dddddd
+dddddd
 
  
 Stateless 는 http와 같이 이전의 상태를 기록하지 않는 접속이다 반면 Stateful은 상태를 기억하고 있는것이다.
