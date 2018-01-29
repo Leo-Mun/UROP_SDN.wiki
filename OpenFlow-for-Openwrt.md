@@ -1,0 +1,1 @@
+Linksys WRTac1200, WRT310N 제품에 이미지 설치함
