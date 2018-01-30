@@ -227,6 +227,7 @@ MAC 프레임 = MAC 헤더 + LLC 프레임 + MAC 트레일러
 LLC 프레임 : LLC 계층이 MAC 계층에게 전송하도록 요청한 데이터
 
 ![](http://cfile28.uf.tistory.com/image/276D8A4D58E4938A149B08)
+![](https://github.com/Leo-Mun/UROP_SDN/blob/master/Wiki's%20resource/prime.PNG)
 
 preamble은 비트동기, start Delimiter은 프레임동기
 
