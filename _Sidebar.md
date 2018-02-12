@@ -30,3 +30,4 @@ Now Studying
 * [[OSI 7 layer]]
 * [[Report]]
 * [[Wireshark]]
+* [[Communication of data]]
