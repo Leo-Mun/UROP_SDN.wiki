@@ -24,6 +24,7 @@ Latest Technology of network
 * [[Intrusion Prevention System]]
 
 Now Studying
+* [[computer Network]]
 * [[in Network]]
 * [[in Network Security]]
 * [[TCP/IP]]
