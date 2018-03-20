@@ -2,7 +2,7 @@
 1. 프로토콜 설계가 용이
 2. 표준화 작업을 통한 개방형 시스템 설계 (Ex. 이미 표준화 작업이 이뤄진 상태라 아무 랜카드 사서 끼우면 작동가능)
 
-### TCP/IP Stack (자세한 사항은 TCP/IP 파일에 있다.)
+### TCP/IP Stack (자세한 사항은 [TCP/IP](https://github.com/Leo-Mun/UROP_SDN/wiki/TCP-IP)에 있다.)
 - Application layer
 - Transport
 - Internet
