@@ -14,7 +14,7 @@ Documentation
 OpenFlow for Openwrt
 * [[OpenFlow for Openwrt]]
 
-Latest Technology of network
+Security of network
 * [[ARP Level]]
 * [[TCP/IP Level]]
 * [[Firewall]]
