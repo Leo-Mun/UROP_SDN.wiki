@@ -61,7 +61,9 @@ splitter : 전화신호와 데이터신호를 분리하여, 데이터 신호를 
 - fiber to the home으로,  splitter 까지는 하나의 광섬유(다이렉트 광섬유)로 오지만 고객별로 분리해야된다. 이때 사용 되는 광신호 분배 네트워크 구조는 AON 과 PON 이있다.
 - AON(active optical network)은 근복적으로 이더넷이며, 5장에서 자세히
 - PON(passive optical network)는 아래 사진과 같은 구조이다.
-[사진]
+
+![](https://github.com/Leo-Mun/UROP_SDN/blob/master/Wiki's%20resource/FTTH.PNG)
+
 - 가정에는 ONT( optical network terminator ) 가 있어 이웃 splitter에 연결한다.
 이떄 splitter는 가정(100보다 적은)에서 오는 신호를 결합하여 co에 있는 OLT( optical line terminator )로 전송한다. 
 
