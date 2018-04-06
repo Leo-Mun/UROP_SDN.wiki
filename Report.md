@@ -59,3 +59,26 @@
 - 문제점 : ARP Spoofing 공격중에 인터넷이 순간순간 되었는데 이 현상이 IP 포워딩을 하여 된건지<br>
          아니면 순간적으로 희생자PC가 정상적인 MAC Table을 가져서 인터넷 연결이 된건지?<br>
          와이어샤크로 패킷을 본 결과 쓸모 없는 패킷이 너무 많이 나오고 아직 모르는 부분이 많아서 패킷을 이해하기 힘듬<br>
+
+## Replace firmware
+### 1. LUCI GUI를 통해서 다양한 버전의 firmware upload 시도
+- 모두 실패
+
+### 2. TFTP를 활용하여 방화벽을 비 활성화 한 다음, 여러 버전의 firmware upload 시도
+- 모두 실패
+
+### 3. 쉘 모드로 접근 시도
+- 30/30/30 초기화 이 후 진행
+- ping은 react됨 ( 확인은 Putty Tool 을 써서 확인 )
+- 그러나 쉘 모드 접근은 안 됨 ( 에러메시지는 "Connection refused")
+
+### 4. .trx 확장자 파일로 upload 시도
+- firmware의 확장자를 .trx로 변경
+- The image file is incorrect 라는 메시지를 받음
+- 실패
+
+### 5. TTL serial cable
+- 아직 cable을 구매 안 해서 시도를 못함
+
+### 6. 부트로더 수정
+- 실패시 위험부담이 커서 아직 시도를 못함
