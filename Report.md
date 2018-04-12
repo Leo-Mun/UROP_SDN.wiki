@@ -65,11 +65,11 @@
 - Connection refused 에러메세지 확인
 
 ### 2. TFTP를 활용하여 방화벽을 비 활성화 한 다음, 여러 버전의 firmware upload 시도
-- Connection refused 에러메세지 확인
+- 올바르지 못한 firmware image라는 에러메세지 확인
 
 ### 3. 쉘 모드로 접근 시도
 - 30/30/30 초기화 이 후 진행
-- ping은 react됨 ( 확인은 Putty Tool 을 써서 확인 )
+- ping은 react됨 ( 확인은 Putty Tool 을 써서 확인,우분투에서도 확인 )
 - 그러나 쉘 모드 접근은 안 됨 ( 에러메시지는 "Connection refused")
 
 ### 4. .trx 확장자 파일로 upload 시도
@@ -82,7 +82,7 @@
 
 ### 6. 부트로더 수정
 - 실패시 위험부담이 커서 아직 시도를 못함
-
+- 수정하기 위해서는 쉘접근을 해야되는데 실패
 -------------
 ## 12. 04. 2018
 - CFE Bootloader 수정하기 위해 Linksys, LEDE 포럼, Linksys 커뮤니티에 문의, 그 결과 세 군데에서 모르겠다는 답변받음
