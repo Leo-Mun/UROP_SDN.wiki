@@ -62,10 +62,10 @@
 
 ## Replace firmware
 ### 1. LUCI GUI를 통해서 다양한 버전의 firmware upload 시도
-- 모두 실패
+- Connection refused 에러메세지 확인
 
 ### 2. TFTP를 활용하여 방화벽을 비 활성화 한 다음, 여러 버전의 firmware upload 시도
-- 모두 실패
+- Connection refused 에러메세지 확인
 
 ### 3. 쉘 모드로 접근 시도
 - 30/30/30 초기화 이 후 진행
@@ -82,3 +82,8 @@
 
 ### 6. 부트로더 수정
 - 실패시 위험부담이 커서 아직 시도를 못함
+
+-------------
+## 12. 04. 2018
+- CFE Bootloader 수정하기 위해 Linksys, LEDE 포럼, Linksys 커뮤니티에 문의, 그 결과 세 군데에서 모르겠다는 답변받음
+- 라우터에 대한 이슈를 해결할 때까지 Mininet을 활용할 계획
