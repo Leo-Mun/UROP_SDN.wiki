@@ -61,6 +61,7 @@
          와이어샤크로 패킷을 본 결과 쓸모 없는 패킷이 너무 많이 나오고 아직 모르는 부분이 많아서 패킷을 이해하기 힘듬<br>
 
 ## Replace firmware
+- 제조사에서 배포한 펌웨어로 우선 기존의 네트워크방식에서 통신, 공격, 방어 실습 후, OpenWrt를 설치하여 SDN망을 구축하기위해 OpenWrt를 설치하기 위해 시도함.
 ### 1. LUCI GUI를 통해서 다양한 버전의 firmware upload 시도
 - Connection refused 에러메세지 확인
 
